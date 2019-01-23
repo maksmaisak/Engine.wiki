@@ -124,6 +124,12 @@ Adds a component of type with the given name and returns it.
 #### `Actor:remove(componentTypeName)`
 Coming soon
 
+#### `Actor:destroy()`
+Destroys the actor and invalidates this object
+
+#### `Actor:isValid()`
+Returns true if this actor is valid (non-destroyed).
+
 # Components
 
 ## `Name`

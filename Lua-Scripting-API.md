@@ -33,7 +33,7 @@ function scene.start()
 end
 
 function scene.update(dt) 
-    Game.find("Cube"):getComponent("Transform"):move(0, 0, 10 * dt)
+    Game.find("Cube"):get("Transform"):move(0, 0, 10 * dt)
 end
 
 return scene
@@ -50,7 +50,7 @@ This scene creates a camera and a cube that's moving forwards 10 units per secon
 Searches for an actor with the given name. If found, returns an object that refers to that actor, otherwise returns nil.
 ```lua
 local cube = Game.find("Cube")
-local position = cube:getComponent("Transform").position
+local position = cube:get("Transform").position
 print(position.x, position.y, position.z)
 ```
 
@@ -110,7 +110,7 @@ Returns the time in seconds since engine startup.
 ```lua
 -- Make the cube move in a circle
 local time = Game.getTime()
-Game.find("Cube"):getComponent("Transform").position = {math.cos(time), 0, math.sin(time)}
+Game.find("Cube"):get("Transform").position = {math.cos(time), 0, math.sin(time)}
 ```
 
 ## `Actor`

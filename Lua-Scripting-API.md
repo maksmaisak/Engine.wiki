@@ -1,7 +1,7 @@
 # Lua Scripting API
 
-The game is made up of actors, which are collections of components such as `Transform`, `Rigidbody`, etc.
-The scripting engine lets you create, modify, and destroy actors though lua scripts.
+The game world is a collection of actors. An actor is a collection of components such as `Transform`, `Rigidbody`, etc.
+The scripting engine lets you create, modify, and destroy actors and their components through lua scripts.
 
 ### Example scene
 The point of entry to lua code is a scene. A scene is a table with callback functions such as `start` and `update(deltaTime)`. Here's an example:

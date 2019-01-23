@@ -127,8 +127,12 @@ Coming soon
 #### `Actor:destroy()`
 Destroys the actor and invalidates this object
 
-#### `Actor:isValid()`
-Returns true if this actor is valid (non-destroyed).
+Properties | Type | Notes
+---|---|---
+isValid | bool | true if this actor is valid (non-destroyed).
+name | string | 
+
+####
 
 # Components
 

@@ -129,7 +129,7 @@ Destroys the actor and invalidates this object
 
 Properties | Type | Notes
 ---|---|---
-isValid | bool | true if this actor is valid (non-destroyed).
+isValid | bool | true if this actor is valid (non-destroyed). Read-only
 name | string | 
 
 ####

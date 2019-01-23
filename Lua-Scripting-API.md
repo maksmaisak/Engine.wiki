@@ -1,6 +1,6 @@
 # Lua Scripting API
 
-The game world is a collection of actors. An actor is a collection of components such as `Transform`, `Rigidbody`, etc.
+The game world is a collection of actors. An actor is a collection of components such as `Transform`, `Rigidbody`, etc. The data stored in the components determines what happens in the game.
 The scripting engine lets you create, modify, and destroy actors and their components through lua scripts.
 
 ### Example scene

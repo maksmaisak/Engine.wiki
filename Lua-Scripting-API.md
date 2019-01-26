@@ -183,7 +183,7 @@ kind | string | "Point", "Directional" or "Spot". Currently only settable throug
 Properties | Type | Notes
 ---|---|---
 isKinematic | bool |
-useGravity | number | 
+useGravity | bool | 
 bounciness | number | should be between 0 and 1
 radius | number | As collision detection is currently only supported between spheres 
 velocity | vector3 table |

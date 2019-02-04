@@ -23,7 +23,7 @@ players = {
 }
 ```
 
-When launched the engine will create a 1920x1200 window and start the scene defined by the script `assets/scripts/arena.lua`. The full list of names used by the engine can be found below.
+When launched, the engine will create a 1920x1200 window and start the scene defined by the script `assets/scripts/arena.lua`. The full list of names used by the engine can be found below.
 
 Custom scripts may access the configuration values through the global table called `Config`:
 

@@ -37,8 +37,11 @@ Note that the config script is setting globals, but instead of setting globals, 
 
 ## Values used by the engine
 
-Value|Type|Note
----|---|---
-width|number|window width in pixels
-height|number|window height in pixels
-startScene|string|full path to the first scene to load, including the .lua extension
+Value|Type|Default value|Note|
+---|---|---|---
+width|number|800|window width in pixels
+height|number|600|window height in pixels
+fullscreen|bool|false|make it fullscreen or not
+vsync|bool|true|use vertical sync or not
+windowTitle|string|"Game"|the title of the window
+startScene|string|`nil`|full path to the first scene to load, including the .lua extension

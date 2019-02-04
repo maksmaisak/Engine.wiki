@@ -10,9 +10,13 @@ Adds a component of type with the given name and returns it.
 Coming soon
 
 #### `Actor:destroy()`
-Destroys the actor and invalidates this object
+Marks the actor for destruction. Note that this actor will only destroyed at the end of this update, and this reference to it will remain valid until then.
+
+#### `Actor:destroyImmediate()`
+Immediately destroys the actor and invalidates this object. Must not be called in callback functions. Just use `Actor:destroy` instead
 
 Properties | Type | Notes
 ---|---|---
-isValid | bool | true if this actor is valid (non-destroyed). Read-only
 name | string | 
+isValid | bool | true if this actor is valid (non-destroyed). Read-only
+isDestroyed | bool | true if this actor is not valid or has been marked for destruction with `Actor:destroy()`. Read-only

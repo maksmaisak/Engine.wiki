@@ -32,3 +32,5 @@ print(Config.width)         -- 1920
 print(Config.bulletSpeed)   -- 30
 print(Config.players[1].ai) -- assets/scripts/playerAI_B.lua
 ```
+
+Note that the config script is setting globals, but instead of setting globals, it sets fields in the `Config` table. That is intentional. The script is ran in a sandboxed environment instead of the global table. It can still read from the global table, but any attempt to set a global will set a field in the `Config` table instead.

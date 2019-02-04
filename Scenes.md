@@ -1,6 +1,8 @@
 # Scenes
 
-A lua-defined scene is a table of callback functions that get called by the engine at specific moments. A scene script must return them All of them are optional and will only be called if they're actually provided. A scene with just the `update` function but no `start` function is still valid.
+A lua-defined scene is a table of callback functions that get called by the engine at specific moments. A scene script must return such a table. Such scripts may be used to load a scene using the `Game.loadScene` function, which takes the path to the script file. The engine automatically loads the scene specified by `Config.startScene` on startup.
+
+All callback functions are optional and will only be called if they're actually provided. A scene with just the `update` function but no `start` function is still valid.
 
 Here's a bare-bones example scene:
 

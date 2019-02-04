@@ -37,6 +37,6 @@ return {
 
 Name|Note
 ---|---
-start|Called once when this scene is being loaded
-update(dt)|Called every update. `dt` stands for "delta time" - the time since the last update
-onCollision(actorA, actorB)|Called when two actors collide
+`start()`|Called once when this scene is being loaded
+`update(dt)`|Called every update. `dt` stands for "delta time" - the time since the last update
+`onCollision(actorA, actorB)`|Called when two actors collide

@@ -39,9 +39,10 @@ Note that the config script is setting globals, but instead of setting globals, 
 
 Value|Type|Default value|Note|
 ---|---|---|---
-width|number|800|window width in pixels
-height|number|600|window height in pixels
-fullscreen|bool|false|make it fullscreen or not
-vsync|bool|true|use vertical sync or not
-windowTitle|string|"Game"|the title of the window
-startScene|string|`nil`|full path to the first scene to load, including the .lua extension
+`width`|number|800|window width in pixels
+`height`|number|600|window height in pixels
+`fullscreen`|bool|false|make it fullscreen or not
+`vsync`|bool|true|use vertical sync or not
+`framerateCap`|number|240|the maximum number of frames per second
+`windowTitle`|string|"Game"|the title of the window
+`startScene`|string|`nil`|full path to the first scene to load, including the .lua extension

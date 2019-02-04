@@ -34,3 +34,11 @@ print(Config.players[1].ai) -- assets/scripts/playerAI_B.lua
 ```
 
 Note that the config script is setting globals, but instead of setting globals, it sets fields in the `Config` table. That is intentional. The script is ran in a sandboxed environment instead of the global table. It can still read from the global table, but any attempt to set a global will set a field in the `Config` table instead.
+
+## Values used by the engine
+
+Value|Type|Note
+---|---|---
+width|number|window width in pixels
+height|number|window height in pixels
+startScene|string|full path to the first scene to load, including the .lua extension

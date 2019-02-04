@@ -44,6 +44,6 @@ This scene creates a camera and a cube that's moving forwards 10 units per secon
 # Reference
 A complete reference of all available functions is listed on the following pages:
 
--[Game](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Game)
--[Actor](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Actor)
--[Components](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Components)
+- [Game](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Game)
+- [Actor](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Actor)
+- [Components](https://github.com/maksmaisak/Saxion_Y2Q2_Rendering/wiki/Components)

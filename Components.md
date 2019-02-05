@@ -8,7 +8,7 @@ Nothing more than a string
 Properties | Type | Notes
 ---|---|---
 position | vector3 table | local position
-rotation | vector3 table | local rotation in euler angles
+rotation | vector3 table | local rotation in euler angles in degrees
 scale | vector3 table | local scale
 
 #### `Transform:move(x, y, z)`

@@ -7,7 +7,7 @@ Gets a component by name, returns nil if not found.
 Adds a component of type with the given name and returns it.
 
 #### `Actor:remove(componentTypeName)`
-Coming soon
+If this actor has a component with the given type name, removes the component from the actor.
 
 #### `Actor:destroy()`
 Marks the actor for destruction. Note that this actor will only destroyed at the end of this update, and this reference to it will remain valid until then.

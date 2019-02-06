@@ -63,7 +63,7 @@ Game.makeActors(scenery)
 
 #### `Game.makeMaterial(materialDefinition)`
 #### `Game.makeMaterial(name, materialDefinition)`
-Takes a material definition and returns an object that may be used for the `material` property of the `RenderInfo` component. This is more efficient than passing the definition directly to RenderInfo, because that would create a new material every time you set it:
+Takes a material definition and returns an object that may be used for the `material` property of the `RenderInfo` component. This is more efficient than passing the definition directly to RenderInfo, because that would create a new material every time you set it. Having fewer materials in the scene is better for performance.
 
 #### BAD – this creates a new material for each cube
 ```lua

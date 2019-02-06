@@ -13,7 +13,7 @@ If this actor has a component with the given type name, removes the component fr
 Marks the actor for destruction. Note that this actor will only destroyed at the end of this update, and this reference to it will remain valid until then.
 
 #### `Actor:destroyImmediate()`
-Immediately destroys the actor and invalidates this object. Must not be called in callback functions. Just use `Actor:destroy` instead
+Immediately destroys the actor and invalidates this object. Must not be called in callback functions. Just use `Actor:destroy` instead.
 
 Properties | Type | Notes
 ---|---|---

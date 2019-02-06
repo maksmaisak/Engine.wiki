@@ -104,12 +104,12 @@ end
 ```
 If you provide a name before the definition, you will be able to get the material later using that name:
 ```lua
+-- somewhere
 Game.makeMaterial("cubeMaterial", {
     diffuse = "models/cube/cube.obj"
 })
 
---somewhere else:
-
+-- somewhere else
 local material = Game.getMaterial("cubeMaterial")
 ```
 ---

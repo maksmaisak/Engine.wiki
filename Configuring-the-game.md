@@ -37,7 +37,7 @@ Note that the config script is setting globals, but instead of setting globals, 
 
 ## Values used by the engine
 
-Value|Type|Default value|Note|
+Name|Type|Default value|Note|
 ---|---|---|---
 `width`|number|800|window width in pixels
 `height`|number|600|window height in pixels

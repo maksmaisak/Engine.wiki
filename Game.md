@@ -1,5 +1,4 @@
-## `Game`
-`Game` is a global table with the following functions:
+## `Game` is a global table with the following functions:
 
 #### `Game.find(name)`
 Searches for an actor with the given name. If found, returns an object that refers to that actor, otherwise returns nil.
@@ -8,6 +7,7 @@ local cube = Game.find("Cube")
 local position = cube:get("Transform").position
 print(position.x, position.y, position.z)
 ```
+---
 
 #### `Game.makeActor(components)`
 Creates an actor from a given table where keys are typenames and values are component definitions.
@@ -23,6 +23,7 @@ Game.makeActor {
     Camera = {}
 }
 ```
+---
 
 #### `Game.makeActors(actorDefinitions)`
 Takes a list of actor definitions and runs Game.makeActor on all of them.
@@ -58,6 +59,48 @@ local scenery = {
 
 Game.makeActors(scenery)
 ```
+---
+
+#### `Game.makeMaterial(table)`
+---
+Takes a material definition and returns an object that may be used for the `material` property of the `RenderInfo` component. This is more efficient than passing the definition directly to RenderInfo, because that would create a new material every time you set it:
+
+### BAD – this creates a new material for each cube
+```lua
+for i in 1,10 do
+    Game.makeActor {
+        Name = "Cube"..i,
+        Transform = {},
+        RenderInfo = {
+            mesh = "models/cube/cube.obj",
+            material = {
+                diffuse = "models/cube/diffuse.png" 
+            }
+        }
+    }
+end
+
+```
+
+### GOOD - this uses the same material for all cubes
+```lua
+
+local cubeMaterial = Game.makeMaterial {
+    diffuse = "models/cube/diffuse.png"
+}
+
+for i in 1,10 do
+    Game.makeActor {
+        Name = "Cube"..i,
+        Transform = {},
+        RenderInfo = {
+            mesh = "models/cube/cube.obj",
+            material = cubeMaterial
+        }
+    }
+end
+
+```
 
 #### `Game.getTime()`
 
@@ -67,3 +110,4 @@ Returns the time in seconds since engine startup.
 local time = Game.getTime()
 Game.find("Cube"):get("Transform").position = {math.cos(time), 0, math.sin(time)}
 ```
+---

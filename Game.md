@@ -103,7 +103,7 @@ for i in 1,10 do
     }
 end
 ```
-If you provide a name before the definition, you will be able to get the material later using that name:
+If you provide a name before the definition, you will be able to retrieve the material later using that name:
 ```lua
 -- somewhere
 Game.makeMaterial("cubeMaterial", {

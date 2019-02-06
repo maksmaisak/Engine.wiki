@@ -61,12 +61,13 @@ Game.makeActors(scenery)
 ```
 ---
 
-#### `Game.makeMaterial(table)`
----
+#### `Game.makeMaterial(materialDefinition)`, `Game.makeMaterial(name, materialDefinition)`
 Takes a material definition and returns an object that may be used for the `material` property of the `RenderInfo` component. This is more efficient than passing the definition directly to RenderInfo, because that would create a new material every time you set it:
 
-### BAD – this creates a new material for each cube
+#### BAD – this creates a new material for each cube
 ```lua
+-- Make 10 cubes
+
 for i in 1,10 do
     Game.makeActor {
         Name = "Cube"..i,
@@ -82,8 +83,9 @@ end
 
 ```
 
-### GOOD - this uses the same material for all cubes
+#### GOOD - this uses the same material for all cubes
 ```lua
+-- Make 10 cubes
 
 local cubeMaterial = Game.makeMaterial {
     diffuse = "models/cube/diffuse.png"
@@ -99,8 +101,18 @@ for i in 1,10 do
         }
     }
 end
-
 ```
+If you provide a name before the definition, you will be able to get the material later using that name:
+```lua
+Game.makeMaterial("cubeMaterial", {
+    diffuse = "models/cube/cube.obj"
+})
+
+--somewhere else:
+
+local material = Game.getMaterial("cubeMaterial")
+```
+---
 
 #### `Game.getTime()`
 

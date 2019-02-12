@@ -124,3 +124,9 @@ local time = Game.getTime()
 Game.find("Cube"):get("Transform").position = {math.cos(time), 0, math.sin(time)}
 ```
 ---
+
+#### `Game.keyboard.isDown(keyName)`
+Returns true if the given key is pressed. The key name is case insensitive.
+```lua
+local shouldMoveForward = Game.keyboard.isDown("up")
+```

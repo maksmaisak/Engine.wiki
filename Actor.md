@@ -6,6 +6,10 @@ Gets a component by name, returns nil if not found.
 #### `Actor:add(componentTypeName)`
 Adds a component of type with the given name and returns it.
 
+#### `Actor:add(componentTypeName, componentDefinition)`
+Adds a component of type with the given name from a given definition and returns it.
+Uses a given component definition to create the component. The type of it depends on the component type, but most use a table.
+
 #### `Actor:remove(componentTypeName)`
 If this actor has a component with the given type name, removes the component from the actor.
 

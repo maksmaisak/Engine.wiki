@@ -21,8 +21,9 @@ Multiplies the current scale by the given values.
 Properties | Type | Notes
 ---|---|---
 mesh | string | path to the mesh, relative to the assets folder. Write-only.
+isEnabled | bool |
 
-A second property, `RenderInfo.material`, is currently only settable when creating the component out of a component definition. See `Game.makeActor`. Supported properties of `material`:
+`RenderInfo.material`, is currently only settable when creating the component out of a component definition. See `Game.makeActor`. Supported properties of `material`:
 
 Properties | Type | Notes
 ---|---|---
@@ -51,3 +52,14 @@ useGravity | bool |
 bounciness | number | should be between 0 and 1
 radius | number | Because collision detection is currently only supported between spheres 
 velocity | vector3 table |
+
+## `UIRect`
+
+Properties | Type | Notes
+---|---|---
+anchorMin | vector2 table | 
+anchorMax | vector2 table | 
+offsetMin | vector2 table | 
+offsetMax | vector2 table |
+pivot     | vector2 table |
+isEnabled | bool          |

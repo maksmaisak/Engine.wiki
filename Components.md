@@ -1,7 +1,7 @@
 # Components
 
 ## `Name`
-Nothing more than a string
+Just a string
 
 ## `Transform`
 
@@ -49,5 +49,5 @@ Properties | Type | Notes
 isKinematic | bool |
 useGravity | bool | 
 bounciness | number | should be between 0 and 1
-radius | number | As collision detection is currently only supported between spheres 
+radius | number | Because collision detection is currently only supported between spheres 
 velocity | vector3 table |

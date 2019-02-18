@@ -57,11 +57,11 @@ velocity | vector3 table |
 
 Properties | Type | Notes
 ---|---|---
-anchorMin | vector2 table | 
-anchorMax | vector2 table | 
-offsetMin | vector2 table | 
-offsetMax | vector2 table |
-pivot     | vector2 table |
+anchorMin | vector2 table | the bottom-left anchor point in normalized coordinates, relative to the parent element
+anchorMax | vector2 table | the top-right anchor point in normalized coordinates, relative to the parent element
+offsetMin | vector2 table | the vector in pixels from the bottom-left anchor-point to the bottom-left corner of the element
+offsetMax | vector2 table | the vector in pixels from the top-right anchor-point to the top-right corner of the element
+pivot     | vector2 table | a vector in normalized coordinates that specifies the point around which the object is rotated and scaled. (0, 0) if bottom-left corner, (1, 1) is top-right, (0.5, 0.5) is center. (0.5, 0.5) by default.
 isEnabled | bool          |
 isMouseOver  | bool | read-only
 wasMouseOver | bool | read-only

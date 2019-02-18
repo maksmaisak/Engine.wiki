@@ -63,3 +63,12 @@ offsetMin | vector2 table |
 offsetMax | vector2 table |
 pivot     | vector2 table |
 isEnabled | bool          |
+isMouseOver  | bool | read-only
+wasMouseOver | bool | read-only
+
+## `Sprite`
+Properties | Type | Notes
+---|---|---
+material | material | can only be set when creating the sprite
+isEnabled | bool |
+textureSize | vector2 table | read-only

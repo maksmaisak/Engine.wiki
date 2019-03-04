@@ -30,6 +30,12 @@ NOTE: this returns a reference to the same music object every time it's called, 
 
 ## `Sound`
 
+Functions | Notes
+---|---
+play()  | Start or resume playing
+pause() | Pause
+stop()  | Stop and rewind to beginning
+
 Properties | Type | Notes
 ---|---|---
 volume | float | from 0 to 100 inclusive

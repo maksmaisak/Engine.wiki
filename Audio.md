@@ -27,3 +27,14 @@ Similar to `makeMusic`, but only opens the file once and returns a reference to 
 NOTE: this returns a reference to the same music object every time it's called, so if you want to have multiple music tracks from the same file playing at the same time, use Game.audio.makeMusic instead.
 
 ---
+
+## `Sound`
+
+Properties | Type | Notes
+---|---|---
+volume | float | from 0 to 100 inclusive
+pitch | float | speed multiplier, 1 by default
+duration | float | in seconds, readonly. Unaffected by pitch
+loop | bool | is the sound looping. False by default
+playingOffset | float | the current position along the track in seconds. You can manually increase this to skip parts of the sound
+status | string | "Playing", "Paused", or "Stopped" depending on the current status. Read-only.

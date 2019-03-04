@@ -47,7 +47,7 @@ status | string | "Playing", "Paused", or "Stopped" depending on the current sta
 
 ## `Music`
 
-Similar to sound, but streams the music from the file instead of loading it all at once. Preferable for large files.
+Similar to sound, but streams the music from the file instead of loading it all at once. Preferable for large files, like long music tracks.
 
 Functions | Notes
 ---|---

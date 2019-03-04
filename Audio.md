@@ -37,4 +37,4 @@ pitch | float | speed multiplier, 1 by default
 duration | float | in seconds, readonly. Unaffected by pitch
 loop | bool | is the sound looping. False by default
 playingOffset | float | the current position along the track in seconds. You can manually increase this to skip parts of the sound
-status | string | "Playing", "Paused", or "Stopped" depending on the current status. Read-only.
+status | string | "Playing", "Paused", or "Stopped" depending on the current status. Read-only

@@ -13,3 +13,17 @@ Similar to `makeSound`, but only loads the sound once and returns a reference to
 NOTE: this returns a reference to the same sound every time it's called, so if you want to have multiple sounds from the same sound file playing at the same time, use Game.audio.makeSound instead.
 
 ---
+
+#### `Game.audio.makeMusic(filepath)`
+Opens a file to stream music from. Returns a reference to a Music object. Stops playing if the music object is garbage-collected. 
+
+See documentation on Music
+
+---
+
+#### `Game.audio.getMusic(filepath)`
+Similar to `makeMusic`, but only opens the file once and returns a reference to that single Music object every time the function is called. Music objects returned from this won't get garbage-collected, as they are retained by the engine. Useful if you don't want to keep a reference to the music object yourself and want to avoid it being garbage-collected while playing.
+
+NOTE: this returns a reference to the same music object every time it's called, so if you want to have multiple music tracks from the same file playing at the same time, use Game.audio.makeMusic instead.
+
+---

@@ -44,3 +44,22 @@ duration | float | in seconds, readonly. Unaffected by pitch
 loop | bool | is the sound looping. False by default
 playingOffset | float | the current position along the track in seconds. You can manually increase this to skip parts of the sound
 status | string | "Playing", "Paused", or "Stopped" depending on the current status. Read-only
+
+## `Music`
+
+Similar to sound, but streams the music from the file instead of loading it all at once. Preferable for large files.
+
+Functions | Notes
+---|---
+play()  | Start or resume playing
+pause() | Pause
+stop()  | Stop and rewind to beginning
+
+Properties | Type | Notes
+---|---|---
+volume | float | from 0 to 100 inclusive
+pitch | float | speed multiplier, 1 by default
+duration | float | in seconds, readonly. Unaffected by pitch
+loop | bool | is it looping. False by default
+playingOffset | float | the current position along the track in seconds. You can manually increase this to skip parts of the track
+status | string | "Playing", "Paused", or "Stopped" depending on the current status. Read-only
